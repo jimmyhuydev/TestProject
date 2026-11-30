@@ -13,9 +13,9 @@ This is a cool new feature.
 
 # Blog posts
 <!-- BLOG-POST-LIST:START -->
-- [Rockstar Workers Vote 75% Against Union Recognition After GTA VI Launch](https://www.ghacks.net/2026/11/27/rockstar-workers-vote-75-against-union-recognition-after-gta-vi-launch/)
-- [Ladybird Browser Enters Alpha, Bringing a Fourth Independent Engine to the Web](https://www.ghacks.net/2026/11/27/ladybird-browser-enters-alpha-bringing-a-fourth-independent-engine-to-the-web/)
-- [OpenAI Fixes a Billing Bug, and ChatGPT Users Will Now Hit GPT-6.2 Limits 40% Faster](https://www.ghacks.net/2026/11/27/openai-fixes-a-billing-bug-and-chatgpt-users-will-now-hit-gpt-6-2-limits-40-faster/)
-- [Microsoft Removes WSUS From Windows Server 2028 After 20 Years](https://www.ghacks.net/2026/11/27/microsoft-removes-wsus-from-windows-server-2028-after-20-years/)
-- [Mario Kart World 1.9.0 Adds Eight Remixed Courses and Two Knockout Tour Routes](https://www.ghacks.net/2026/11/27/mario-kart-world-1-9-0-adds-eight-remixed-courses-and-two-knockout-tour-routes/)
+- [CrystalDiskMark Developer Is Building CPUiX, a Benchmark for 40 Years of Processors](https://www.ghacks.net/2026/11/30/crystaldiskmark-developer-is-building-cpuix-a-benchmark-for-40-years-of-processors/)
+- [YouTube Flags a Six-Year-Old Video as Spam for Linking to Firefox&#39;s Homepage](https://www.ghacks.net/2026/11/30/youtube-flags-a-six-year-old-video-as-spam-for-linking-to-firefoxs-homepage/)
+- [Schools, Courts and Pools Around the World Are Banning Meta&#39;s Smart Glasses](https://www.ghacks.net/2026/11/30/schools-courts-and-pools-around-the-world-are-banning-metas-smart-glasses/)
+- [Subnautica 2&#39;s First Major Update, Tar Trek, Arrives December 1 With a Climbing Mech](https://www.ghacks.net/2026/11/30/subnautica-2s-first-major-update-tar-trek-arrives-december-1-with-a-climbing-mech/)
+- [TSMC Roadmap Shows Most Chipmakers Skipping A16 and Jumping From 2nm Straight to A14](https://www.ghacks.net/2026/11/29/tsmc-roadmap-shows-most-chipmakers-skipping-a16-and-jumping-from-2nm-straight-to-a14/)
 <!-- BLOG-POST-LIST:END -->
