@@ -13,9 +13,9 @@ This is a cool new feature.
 
 # Blog posts
 <!-- BLOG-POST-LIST:START -->
+- [Valve Cancels February&#39;s Steam Next Fest as New Game Submissions Overwhelm Steam](https://www.ghacks.net/2026/12/01/valve-cancels-februarys-steam-next-fest-as-new-game-submissions-overwhelm-steam/)
+- [Amazon Takes On Microsoft Office With AI-Native Quick Docs, Sheets and Slides](https://www.ghacks.net/2026/12/01/amazon-takes-on-microsoft-office-with-ai-native-quick-docs-sheets-and-slides/)
+- [Anthropic&#39;s AI Found a Theoretical Weakness in Post-Quantum Encryption, but Encryption Is Not Broken](https://www.ghacks.net/2026/12/01/anthropics-ai-found-a-theoretical-weakness-in-post-quantum-encryption-but-encryption-is-not-broken/)
+- [Microsoft Says It Has Fixed 80% of File Explorer&#39;s Lag in Windows 11](https://www.ghacks.net/2026/12/01/microsoft-says-it-has-fixed-80-of-file-explorers-lag-in-windows-11/)
 - [CrystalDiskMark Developer Is Building CPUiX, a Benchmark for 40 Years of Processors](https://www.ghacks.net/2026/11/30/crystaldiskmark-developer-is-building-cpuix-a-benchmark-for-40-years-of-processors/)
-- [YouTube Flags a Six-Year-Old Video as Spam for Linking to Firefox&#39;s Homepage](https://www.ghacks.net/2026/11/30/youtube-flags-a-six-year-old-video-as-spam-for-linking-to-firefoxs-homepage/)
-- [Schools, Courts and Pools Around the World Are Banning Meta&#39;s Smart Glasses](https://www.ghacks.net/2026/11/30/schools-courts-and-pools-around-the-world-are-banning-metas-smart-glasses/)
-- [Subnautica 2&#39;s First Major Update, Tar Trek, Arrives December 1 With a Climbing Mech](https://www.ghacks.net/2026/11/30/subnautica-2s-first-major-update-tar-trek-arrives-december-1-with-a-climbing-mech/)
-- [TSMC Roadmap Shows Most Chipmakers Skipping A16 and Jumping From 2nm Straight to A14](https://www.ghacks.net/2026/11/29/tsmc-roadmap-shows-most-chipmakers-skipping-a16-and-jumping-from-2nm-straight-to-a14/)
 <!-- BLOG-POST-LIST:END -->
