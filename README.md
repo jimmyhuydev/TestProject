@@ -13,9 +13,9 @@ This is a cool new feature.
 
 # Blog posts
 <!-- BLOG-POST-LIST:START -->
+- [MindsEye Studio Sues YouTuber for $200 Million Over Alleged Sabotage Campaign](https://www.ghacks.net/2026/12/02/mindseye-studio-sues-youtuber-for-200-million-over-alleged-sabotage-campaign/)
+- [Jensen Huang Tells Congress He Does Not Believe He Gave Secrets to Alice Huang](https://www.ghacks.net/2026/12/02/jensen-huang-tells-congress-he-does-not-believe-he-gave-secrets-to-alice-huang/)
+- [Google Now Lets You Keep Search History Without Letting It Train Its AI](https://www.ghacks.net/2026/12/02/google-now-lets-you-keep-search-history-without-letting-it-train-its-ai/)
+- [Raspberry Pi OS Moves to Daily Images and Drops Preinstalled Browsers Over AI-Fueled Exploits](https://www.ghacks.net/2026/12/02/raspberry-pi-os-moves-to-daily-images-and-drops-preinstalled-browsers-over-ai-fueled-exploits/)
 - [Valve Cancels February&#39;s Steam Next Fest as New Game Submissions Overwhelm Steam](https://www.ghacks.net/2026/12/01/valve-cancels-februarys-steam-next-fest-as-new-game-submissions-overwhelm-steam/)
-- [Amazon Takes On Microsoft Office With AI-Native Quick Docs, Sheets and Slides](https://www.ghacks.net/2026/12/01/amazon-takes-on-microsoft-office-with-ai-native-quick-docs-sheets-and-slides/)
-- [Anthropic&#39;s AI Found a Theoretical Weakness in Post-Quantum Encryption, but Encryption Is Not Broken](https://www.ghacks.net/2026/12/01/anthropics-ai-found-a-theoretical-weakness-in-post-quantum-encryption-but-encryption-is-not-broken/)
-- [Microsoft Says It Has Fixed 80% of File Explorer&#39;s Lag in Windows 11](https://www.ghacks.net/2026/12/01/microsoft-says-it-has-fixed-80-of-file-explorers-lag-in-windows-11/)
-- [CrystalDiskMark Developer Is Building CPUiX, a Benchmark for 40 Years of Processors](https://www.ghacks.net/2026/11/30/crystaldiskmark-developer-is-building-cpuix-a-benchmark-for-40-years-of-processors/)
 <!-- BLOG-POST-LIST:END -->
