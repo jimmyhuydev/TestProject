@@ -13,9 +13,9 @@ This is a cool new feature.
 
 # Blog posts
 <!-- BLOG-POST-LIST:START -->
+- [Marvel&#39;s Iron Man Gets Its First Trailer and a 2027 Release, Four Years After Its Announcement](https://www.ghacks.net/2026/12/03/marvels-iron-man-gets-its-first-trailer-and-a-2027-release-four-years-after-its-announcement/)
+- [UK Will Ban Hospitals, Schools and Councils From Paying Ransomware Gangs](https://www.ghacks.net/2026/12/03/uk-will-ban-hospitals-schools-and-councils-from-paying-ransomware-gangs/)
+- [Firefox Speeds Up Post-Quantum Plans After NSA and Tech Giants Warn About AI Code-Breaking](https://www.ghacks.net/2026/12/03/firefox-speeds-up-post-quantum-plans-after-nsa-and-tech-giants-warn-about-ai-code-breaking/)
+- [Microsoft Confirms an Old Disc-Burning Driver Is Stopping Some Windows 11 PCs From Booting](https://www.ghacks.net/2026/12/03/microsoft-confirms-an-old-disc-burning-driver-is-stopping-some-windows-11-pcs-from-booting/)
 - [MindsEye Studio Sues YouTuber for $200 Million Over Alleged Sabotage Campaign](https://www.ghacks.net/2026/12/02/mindseye-studio-sues-youtuber-for-200-million-over-alleged-sabotage-campaign/)
-- [Jensen Huang Tells Congress He Does Not Believe He Gave Secrets to Alice Huang](https://www.ghacks.net/2026/12/02/jensen-huang-tells-congress-he-does-not-believe-he-gave-secrets-to-alice-huang/)
-- [Google Now Lets You Keep Search History Without Letting It Train Its AI](https://www.ghacks.net/2026/12/02/google-now-lets-you-keep-search-history-without-letting-it-train-its-ai/)
-- [Raspberry Pi OS Moves to Daily Images and Drops Preinstalled Browsers Over AI-Fueled Exploits](https://www.ghacks.net/2026/12/02/raspberry-pi-os-moves-to-daily-images-and-drops-preinstalled-browsers-over-ai-fueled-exploits/)
-- [Valve Cancels February&#39;s Steam Next Fest as New Game Submissions Overwhelm Steam](https://www.ghacks.net/2026/12/01/valve-cancels-februarys-steam-next-fest-as-new-game-submissions-overwhelm-steam/)
 <!-- BLOG-POST-LIST:END -->
