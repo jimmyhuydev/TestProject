@@ -13,9 +13,9 @@ This is a cool new feature.
 
 # Blog posts
 <!-- BLOG-POST-LIST:START -->
-- [Larian Says Divinity Makes Baldur&#39;s Gate 3 Look Linear, Shares First Big Details](https://www.ghacks.net/2026/12/04/larian-says-divinity-makes-baldurs-gate-3-look-linear-shares-first-big-details/)
-- [IDC Says PC and Phone Prices Will Keep Rising Until at Least Late 2028 as AI Eats Memory Supply](https://www.ghacks.net/2026/12/04/idc-says-pc-and-phone-prices-will-keep-rising-until-at-least-late-2028-as-ai-eats-memory-supply/)
-- [YouTube TV Raises Its Standard Plan to $89.99 a Month, Pushing the Yearly Cost Near $1,080](https://www.ghacks.net/2026/12/04/youtube-tv-raises-its-standard-plan-to-89-99-a-month-pushing-the-yearly-cost-near-1080/)
-- [EU Says Meta Failed to Stop Scam Ads on Facebook and Instagram, Threatens Fine of Up to 6% of Turnover](https://www.ghacks.net/2026/12/04/eu-says-meta-failed-to-stop-scam-ads-on-facebook-and-instagram-threatens-fine-of-up-to-6-of-turnover/)
-- [Marvel&#39;s Iron Man Gets Its First Trailer and a 2027 Release, Four Years After Its Announcement](https://www.ghacks.net/2026/12/03/marvels-iron-man-gets-its-first-trailer-and-a-2027-release-four-years-after-its-announcement/)
+- [Pennsylvania sweepstakes casino ban bill HB 2801 expires without a vote](https://www.ghacks.net/2026/12/06/pennsylvania-sweepstakes-casino-ban-bill-expires/)
+- [Drake&#39;s Fortnite Concert Sets a 19 Million Player Record as Fortnite Infinite Launches](https://www.ghacks.net/2026/12/06/drakes-fortnite-concert-sets-a-19-million-player-record-as-fortnite-infinite-launches/)
+- [Intel Lists a Hyper-Threading Bug in 12th to 14th Gen CPUs and Says It Will Not Fix It](https://www.ghacks.net/2026/12/06/intel-lists-a-hyper-threading-bug-in-12th-to-14th-gen-cpus-and-says-it-will-not-fix-it/)
+- [Chrome and Edge Will Stop Trusting P-256 Certificate Authorities as OpenAI and Anthropic Confirm Crypto Flaws](https://www.ghacks.net/2026/12/06/chrome-and-edge-will-stop-trusting-p-256-certificate-authorities-as-openai-and-anthropic-confirm-crypto-flaws/)
+- [Eight US Banks Sent Hashed Social Security Numbers to X and Reddit Before Applicants Hit Submit](https://www.ghacks.net/2026/12/06/eight-us-banks-sent-hashed-social-security-numbers-to-x-and-reddit-before-applicants-hit-submit/)
 <!-- BLOG-POST-LIST:END -->
