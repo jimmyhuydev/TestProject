@@ -13,9 +13,9 @@ This is a cool new feature.
 
 # Blog posts
 <!-- BLOG-POST-LIST:START -->
-- [Pennsylvania sweepstakes casino ban bill HB 2801 expires without a vote](https://www.ghacks.net/2026/12/06/pennsylvania-sweepstakes-casino-ban-bill-expires/)
-- [Drake&#39;s Fortnite Concert Sets a 19 Million Player Record as Fortnite Infinite Launches](https://www.ghacks.net/2026/12/06/drakes-fortnite-concert-sets-a-19-million-player-record-as-fortnite-infinite-launches/)
-- [Intel Lists a Hyper-Threading Bug in 12th to 14th Gen CPUs and Says It Will Not Fix It](https://www.ghacks.net/2026/12/06/intel-lists-a-hyper-threading-bug-in-12th-to-14th-gen-cpus-and-says-it-will-not-fix-it/)
-- [Chrome and Edge Will Stop Trusting P-256 Certificate Authorities as OpenAI and Anthropic Confirm Crypto Flaws](https://www.ghacks.net/2026/12/06/chrome-and-edge-will-stop-trusting-p-256-certificate-authorities-as-openai-and-anthropic-confirm-crypto-flaws/)
-- [Eight US Banks Sent Hashed Social Security Numbers to X and Reddit Before Applicants Hit Submit](https://www.ghacks.net/2026/12/06/eight-us-banks-sent-hashed-social-security-numbers-to-x-and-reddit-before-applicants-hit-submit/)
+- [Path of Exile 2 Leaves Early Access on December 11 as a Free Game With Two New Classes](https://www.ghacks.net/2026/12/08/path-of-exile-2-leaves-early-access-on-december-11-as-a-free-game-with-two-new-classes/)
+- [Chrome 160 Will Be the Last Version for Windows 10 Builds Older Than 1809](https://www.ghacks.net/2026/12/08/chrome-160-will-be-the-last-version-for-windows-10-builds-older-than-1809/)
+- [Corsair Halts Nautilus II Cooler Shipments Over Coolant Leaks and Offers Free Replacement Brackets](https://www.ghacks.net/2026/12/08/corsair-halts-nautilus-ii-cooler-shipments-over-coolant-leaks-and-offers-free-replacement-brackets/)
+- [TeamViewer Fixes a Maximum-Severity Flaw Chain That Lets Attackers Run Code Without Logging In](https://www.ghacks.net/2026/12/08/teamviewer-fixes-a-maximum-severity-flaw-chain-that-lets-attackers-run-code-without-logging-in/)
+- [Bethesda Flies a Terminally Ill Fan Out to Play The Elder Scrolls 6: Sentinel Early](https://www.ghacks.net/2026/12/07/bethesda-flies-a-terminally-ill-fan-out-to-play-the-elder-scrolls-6-sentinel-early/)
 <!-- BLOG-POST-LIST:END -->
