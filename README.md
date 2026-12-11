@@ -13,9 +13,9 @@ This is a cool new feature.
 
 # Blog posts
 <!-- BLOG-POST-LIST:START -->
+- [Diablo First Person Mod Is Complete and Lets You Play the 1996 Classic From a New View](https://www.ghacks.net/2026/12/10/diablo-first-person-mod-is-complete-and-lets-you-play-the-1996-classic-from-a-new-view/)
+- [Spotify Adds Unlimited Listening for More Than 10,000 Audiobooks, but Only for Audiobooks+](https://www.ghacks.net/2026/12/10/spotify-adds-unlimited-listening-for-more-than-10000-audiobooks-but-only-for-audiobooks/)
+- [Google Releases Nano Banana 3 With Image Layers, Transparent Backgrounds and 8K Upscaling](https://www.ghacks.net/2026/12/10/google-releases-nano-banana-3-with-image-layers-transparent-backgrounds-and-8k-upscaling/)
+- [Microsoft Confirms Windows 11 December Update Breaks Bluetooth Hands-Free Calling](https://www.ghacks.net/2026/12/10/microsoft-confirms-windows-11-december-update-breaks-bluetooth-hands-free-calling/)
 - [War Thunder&#39;s Official Forum Goes Read-Only December 28 and Will Be Deleted in February](https://www.ghacks.net/2026/12/09/war-thunders-official-forum-goes-read-only-december-28-and-will-be-deleted-in-february/)
-- [Raspberry Pi 5 Gets Suspend to RAM in a Preview That Draws Under 600mW](https://www.ghacks.net/2026/12/09/raspberry-pi-5-gets-suspend-to-ram-in-a-preview-that-draws-under-600mw/)
-- [OpenWrt Cuts Security Support to One Stable Release at a Time](https://www.ghacks.net/2026/12/09/openwrt-cuts-security-support-to-one-stable-release-at-a-time/)
-- [LibreOffice Downloads Near 6 Million a Month as Donations Reach Record Levels](https://www.ghacks.net/2026/12/09/libreoffice-downloads-near-6-million-a-month-as-donations-reach-record-levels/)
-- [Path of Exile 2 Leaves Early Access on December 11 as a Free Game With Two New Classes](https://www.ghacks.net/2026/12/08/path-of-exile-2-leaves-early-access-on-december-11-as-a-free-game-with-two-new-classes/)
 <!-- BLOG-POST-LIST:END -->
