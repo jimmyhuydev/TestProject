@@ -13,9 +13,9 @@ This is a cool new feature.
 
 # Blog posts
 <!-- BLOG-POST-LIST:START -->
-- [Diablo First Person Mod Is Complete and Lets You Play the 1996 Classic From a New View](https://www.ghacks.net/2026/12/10/diablo-first-person-mod-is-complete-and-lets-you-play-the-1996-classic-from-a-new-view/)
-- [Spotify Adds Unlimited Listening for More Than 10,000 Audiobooks, but Only for Audiobooks+](https://www.ghacks.net/2026/12/10/spotify-adds-unlimited-listening-for-more-than-10000-audiobooks-but-only-for-audiobooks/)
-- [Google Releases Nano Banana 3 With Image Layers, Transparent Backgrounds and 8K Upscaling](https://www.ghacks.net/2026/12/10/google-releases-nano-banana-3-with-image-layers-transparent-backgrounds-and-8k-upscaling/)
-- [Microsoft Confirms Windows 11 December Update Breaks Bluetooth Hands-Free Calling](https://www.ghacks.net/2026/12/10/microsoft-confirms-windows-11-december-update-breaks-bluetooth-hands-free-calling/)
-- [War Thunder&#39;s Official Forum Goes Read-Only December 28 and Will Be Deleted in February](https://www.ghacks.net/2026/12/09/war-thunders-official-forum-goes-read-only-december-28-and-will-be-deleted-in-february/)
+- [Nvidia Reflex 2 Is Finally Out: Frame Warp Cuts Latency by up to 74% in The Finals](https://www.ghacks.net/2026/12/11/nvidia-reflex-2-with-frame-warp-is-out-in-the-finals-and-cuts-pc-latency-by-up-to-74/)
+- [Linux Is Going to Space: Linux Foundation Backs a Common OS for Satellites and Spacecraft](https://www.ghacks.net/2026/12/11/linux-foundation-launches-space-grade-linux-foundation-to-build-a-common-linux-for-spacecraft/)
+- [Linux Is Going to Space: Linux Foundation Backs a Common OS for Satellites and Spacecraft](https://www.ghacks.net/2026/12/11/linux-foundation-launches-space-grade-linux-foundation-to-build-a-common-linux-for-spacecraft/)
+- [Cloudflare Will Switch Off 1.1.1.1 DNS in Belgium on January 2: What to Use Instead](https://www.ghacks.net/2026/12/11/cloudflare-will-shut-off-1-1-1-1-dns-in-belgium-on-january-2-after-a-piracy-blocking-order/)
+- [BioShock Is Back: 2K Announces a 2028 Remake, New Game Memento Mori and a Free Legacy Update](https://www.ghacks.net/2026/12/11/bioshock-returns-with-a-2028-remake-new-game-memento-mori-and-a-free-legacy-collection-update/)
 <!-- BLOG-POST-LIST:END -->
