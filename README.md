@@ -13,9 +13,9 @@ This is a cool new feature.
 
 # Blog posts
 <!-- BLOG-POST-LIST:START -->
+- [The Witcher 4 Hits 1 Million Wishlists in Under 24 Hours After Its Lady Gaga Reveal](https://www.ghacks.net/2026/12/13/the-witcher-4-hits-1-million-wishlists-in-under-24-hours-after-its-lady-gaga-reveal/)
+- [Geardox Is a New Open Source DOS Emulator That Builds the Right Retro PC for Each Game](https://www.ghacks.net/2026/12/13/geardox-is-a-new-open-source-dos-emulator-that-builds-the-right-retro-pc-for-each-game/)
+- [WD TrackFlex Hard Drives Switch Between CMR and SMR With One Command for up to 25% More Capacity](https://www.ghacks.net/2026/12/13/wd-trackflex-hard-drives-switch-between-cmr-and-smr-with-one-command-for-up-to-25-more-capacity/)
+- [Windows 11 KB5143899 Fixes Bluetooth Calling, but Task Manager Still Shows the Wrong CPU Speed](https://www.ghacks.net/2026/12/13/windows-11-kb5143899-fixes-bluetooth-calling-but-task-manager-still-shows-the-wrong-cpu-speed/)
 - [Nvidia Reflex 2 Is Finally Out: Frame Warp Cuts Latency by up to 74% in The Finals](https://www.ghacks.net/2026/12/11/nvidia-reflex-2-with-frame-warp-is-out-in-the-finals-and-cuts-pc-latency-by-up-to-74/)
-- [Linux Is Going to Space: Linux Foundation Backs a Common OS for Satellites and Spacecraft](https://www.ghacks.net/2026/12/11/linux-foundation-launches-space-grade-linux-foundation-to-build-a-common-linux-for-spacecraft/)
-- [Linux Is Going to Space: Linux Foundation Backs a Common OS for Satellites and Spacecraft](https://www.ghacks.net/2026/12/11/linux-foundation-launches-space-grade-linux-foundation-to-build-a-common-linux-for-spacecraft/)
-- [Cloudflare Will Switch Off 1.1.1.1 DNS in Belgium on January 2: What to Use Instead](https://www.ghacks.net/2026/12/11/cloudflare-will-shut-off-1-1-1-1-dns-in-belgium-on-january-2-after-a-piracy-blocking-order/)
-- [BioShock Is Back: 2K Announces a 2028 Remake, New Game Memento Mori and a Free Legacy Update](https://www.ghacks.net/2026/12/11/bioshock-returns-with-a-2028-remake-new-game-memento-mori-and-a-free-legacy-collection-update/)
 <!-- BLOG-POST-LIST:END -->
