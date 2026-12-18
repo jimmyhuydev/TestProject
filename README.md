@@ -13,9 +13,9 @@ This is a cool new feature.
 
 # Blog posts
 <!-- BLOG-POST-LIST:START -->
+- [Classic Outlook Gets Support Until at Least 2035, and Microsoft Drops Its Automatic Switch](https://www.ghacks.net/2026/12/17/classic-outlook-support-2035-new-outlook/)
+- [Mailbird Next 4.38.2 for Windows Shipped With Malware, and Mailbird Advises Reinstalling Windows](https://www.ghacks.net/2026/12/17/mailbird-next-4-38-2-malware-windows/)
+- [Google Search Without AI Is Coming to Schools and Parents in a $1 Billion FTC Settlement](https://www.ghacks.net/2026/12/17/google-search-without-ai-is-coming-to-schools-and-parents-in-a-1-billion-ftc-settlement/)
+- [Path of Exile 2 Halves Army Costs and Weakens Sevira&#39;s Castle in Upcoming 1.0 Fixes](https://www.ghacks.net/2026/12/17/path-of-exile-2-1-0-endgame-fixes/)
 - [Meta Must Let Rival AI Agents Back on WhatsApp in the UK, CMA Orders](https://www.ghacks.net/2026/12/16/whatsapp-rival-ai-agents-cma-meta-order/)
-- [Backblaze Drive Stats Q3 2026: 96% of New Hard Drives Are 20TB or Larger](https://www.ghacks.net/2026/12/16/backblaze-drive-stats-q3-2026-failure-rates/)
-- [Radeon RX 6000 and RX 5000 Cards Get No Fix for Firmware Flaws, AMD Confirms](https://www.ghacks.net/2026/12/16/radeon-rx-6000-5000-firmware-flaws-no-fix/)
-- [Roblox Pre-Roll Video Ads Start Playing While Games Load, and Creators Cannot Opt Out](https://www.ghacks.net/2026/12/16/roblox-pre-roll-video-ads-loading-screens/)
-- [World of Warcraft Drops Its Eight-Week Patch Schedule as Eclipse Slips to February 16](https://www.ghacks.net/2026/12/15/world-of-warcraft-drops-its-eight-week-patch-schedule-as-eclipse-slips-to-february-16/)
 <!-- BLOG-POST-LIST:END -->
