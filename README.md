@@ -13,9 +13,9 @@ This is a cool new feature.
 
 # Blog posts
 <!-- BLOG-POST-LIST:START -->
-- [Memory Prices Rose Again as Micron Warns DRAM Supply Will Be Tighter in 2027](https://www.ghacks.net/2026/12/18/memory-prices-micron-dram-supply-2027/)
-- [Keenadu Android Malware Victims in Germany Now See a Warning Pop-Up From the BSI](https://www.ghacks.net/2026/12/18/keenadu-android-malware-bsi-warning-germany/)
-- [TikTok Must Disable Infinite Scroll in the EU After a €1.91 Billion Digital Services Act Fine](https://www.ghacks.net/2026/12/18/tiktok-eu-fine-infinite-scroll-digital-services-act/)
-- [Firestorm, a Free Command &amp; Conquer Shooter From the Renegade X Team, Launches December 18](https://www.ghacks.net/2026/12/18/firestorm-free-command-conquer-shooter-renegade-x/)
-- [Classic Outlook Gets Support Until at Least 2035, and Microsoft Drops Its Automatic Switch](https://www.ghacks.net/2026/12/17/classic-outlook-support-2035-new-outlook/)
+- [AI Chatbot Toys Pulled by Amazon, Walmart and Macy&#39;s After Safety Tests Find Explicit Answers](https://www.ghacks.net/2026/12/20/ai-chatbot-toys-amazon-walmart-macys-pirg/)
+- [Ace Combat 8 Demo Arrives on PS5, Xbox and Steam, and Progress Carries Over](https://www.ghacks.net/2026/12/20/ace-combat-8-demo-ps5-xbox-steam/)
+- [LG AIbyME Sends Screen Images to ChatGPT or Gemini on New UltraGear Monitors](https://www.ghacks.net/2026/12/20/lg-aibyme-ultragear-monitor-screen-chatgpt-gemini/)
+- [1Password Browser Extension Can Still Reveal Saved Emails to Websites on Default Settings](https://www.ghacks.net/2026/12/20/1password-browser-extension-autofill-email-leak/)
+- [Google Search Now Asks Signed-Out Users to Sign In After Three Pages of Results](https://www.ghacks.net/2026/12/20/google-search-signed-out-limit-three-pages/)
 <!-- BLOG-POST-LIST:END -->
