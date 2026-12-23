@@ -13,9 +13,9 @@ This is a cool new feature.
 
 # Blog posts
 <!-- BLOG-POST-LIST:START -->
+- [SVT-AV2, an Open-Source AV2 Video Encoder From AOMedia, Is Now Available as a Release Candidate](https://www.ghacks.net/2026/12/22/svt-av2-open-source-av2-encoder-release-candidate/)
+- [iOS 27.3.1 Fixes a MobileBackup Zero-Day That Was Exploited in Targeted Attacks on iPhones](https://www.ghacks.net/2026/12/22/ios-27-3-1-mobilebackup-zero-day-fix/)
+- [Google Home App&#39;s Ask Home Now Answers Everyday Questions and Builds Automations in Conversation](https://www.ghacks.net/2026/12/22/google-home-ask-home-gemini-automations-update/)
+- [Amazon Prime Members Can Claim 8 Free PC Games on Luna, and Two Expire December 23](https://www.ghacks.net/2026/12/22/amazon-prime-free-pc-games-luna-december/)
 - [Flock Safety Will Delete Police License Plate Search Logs From Before 2025 on January 1](https://www.ghacks.net/2026/12/21/flock-safety-license-plate-search-logs-delete/)
-- [ChatGPT Usage Limits Are Now Shared With Codex, but Instant Chats Stay Unlimited](https://www.ghacks.net/2026/12/21/chatgpt-usage-limits-shared-codex-instant-unlimited/)
-- [UnhobbleX Spreads PhysX Across 32 CPU Threads for Free, Doubling Borderlands 2 Frame Rates](https://www.ghacks.net/2026/12/21/unhobblex-physx-mod-cpu-threads-borderlands-2/)
-- [Windows 11 Will Drop Legacy BIOS Support, and PCs Without UEFI Cannot Install the Next Version](https://www.ghacks.net/2026/12/21/windows-11-legacy-bios-support-uefi-next-version/)
-- [AI Chatbot Toys Pulled by Amazon, Walmart and Macy&#39;s After Safety Tests Find Explicit Answers](https://www.ghacks.net/2026/12/20/ai-chatbot-toys-amazon-walmart-macys-pirg/)
 <!-- BLOG-POST-LIST:END -->
