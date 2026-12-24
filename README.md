@@ -13,9 +13,9 @@ This is a cool new feature.
 
 # Blog posts
 <!-- BLOG-POST-LIST:START -->
+- [Photoshop 28.1 and Lightroom Let Users Turn Off Generative AI Features With One Setting](https://www.ghacks.net/2026/12/23/photoshop-lightroom-turn-off-generative-ai/)
+- [Microsoft Edge Passwords and History Can Sync to Copilot From January After an Opt-In Prompt](https://www.ghacks.net/2026/12/23/microsoft-edge-passwords-sync-copilot-january/)
+- [Just the Links, a Free EFF Extension, Removes AI Overviews From Google and Bing Search Results](https://www.ghacks.net/2026/12/23/just-the-links-eff-ai-overviews-google-bing/)
+- [Roblox Sued by FTC, Pennsylvania and Utah Over Child Safety Claims and Children&#39;s Privacy](https://www.ghacks.net/2026/12/23/roblox-ftc-lawsuit-child-safety-coppa/)
 - [SVT-AV2, an Open-Source AV2 Video Encoder From AOMedia, Is Now Available as a Release Candidate](https://www.ghacks.net/2026/12/22/svt-av2-open-source-av2-encoder-release-candidate/)
-- [iOS 27.3.1 Fixes a MobileBackup Zero-Day That Was Exploited in Targeted Attacks on iPhones](https://www.ghacks.net/2026/12/22/ios-27-3-1-mobilebackup-zero-day-fix/)
-- [Google Home App&#39;s Ask Home Now Answers Everyday Questions and Builds Automations in Conversation](https://www.ghacks.net/2026/12/22/google-home-ask-home-gemini-automations-update/)
-- [Amazon Prime Members Can Claim 8 Free PC Games on Luna, and Two Expire December 23](https://www.ghacks.net/2026/12/22/amazon-prime-free-pc-games-luna-december/)
-- [Flock Safety Will Delete Police License Plate Search Logs From Before 2025 on January 1](https://www.ghacks.net/2026/12/21/flock-safety-license-plate-search-logs-delete/)
 <!-- BLOG-POST-LIST:END -->
