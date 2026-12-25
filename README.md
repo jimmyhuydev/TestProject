@@ -13,9 +13,9 @@ This is a cool new feature.
 
 # Blog posts
 <!-- BLOG-POST-LIST:START -->
-- [Photoshop 28.1 and Lightroom Let Users Turn Off Generative AI Features With One Setting](https://www.ghacks.net/2026/12/23/photoshop-lightroom-turn-off-generative-ai/)
-- [Microsoft Edge Passwords and History Can Sync to Copilot From January After an Opt-In Prompt](https://www.ghacks.net/2026/12/23/microsoft-edge-passwords-sync-copilot-january/)
-- [Just the Links, a Free EFF Extension, Removes AI Overviews From Google and Bing Search Results](https://www.ghacks.net/2026/12/23/just-the-links-eff-ai-overviews-google-bing/)
-- [Roblox Sued by FTC, Pennsylvania and Utah Over Child Safety Claims and Children&#39;s Privacy](https://www.ghacks.net/2026/12/23/roblox-ftc-lawsuit-child-safety-coppa/)
-- [SVT-AV2, an Open-Source AV2 Video Encoder From AOMedia, Is Now Available as a Release Candidate](https://www.ghacks.net/2026/12/22/svt-av2-open-source-av2-encoder-release-candidate/)
+- [Aurora Silicon Beta Puts Linux on Apple&#39;s M1 to M6 Macs and the MacBook Neo](https://www.ghacks.net/2026/12/24/aurora-silicon-linux-apple-silicon-macs-beta/)
+- [Aurora Silicon Beta Puts Linux on Apple&#39;s M1 to M6 Macs and the MacBook Neo](https://www.ghacks.net/2026/12/24/aurora-silicon-linux-apple-silicon-macs-beta/)
+- [Proton Translate Is a Free, Private Translator for Text, Images and Documents in 75 Languages](https://www.ghacks.net/2026/12/24/proton-translate-private-translator-75-languages/)
+- [GPUScope Lets a Web Page Identify the Site or YouTube Video Open in Another Browser Tab](https://www.ghacks.net/2026/12/24/gpuscope-gpu-side-channel-browser-tabs/)
+- [Hollow Knight: Silksong Gets Steelslayer, a Second Free Expansion, in 2027 After Sea of Sorrow](https://www.ghacks.net/2026/12/24/silksong-steelslayer-second-free-expansion/)
 <!-- BLOG-POST-LIST:END -->
